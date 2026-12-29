@@ -1,0 +1,10 @@
+scope,mode,requested_threads,actual_threads_used,frames_processed,avg_time_ms,min_time_ms,max_time_ms,fps,speedup,efficiency_percent
+stage7-sequential-baseline,Sequential (Stage 7),1,1,6,762.833,762.833,762.833,7.87,1.0,100.0
+end-to-end-pipeline,OpenMP (1 thread),1,1,6,1070.887,841.579,1514.923,5.6,0.712,71.23
+end-to-end-pipeline,OpenMP (2 threads),2,2,6,820.477,766.789,853.174,7.31,0.93,46.49
+end-to-end-pipeline,OpenMP (4 threads),4,4,6,738.499,668.614,829.36,8.12,1.033,25.82
+end-to-end-pipeline,OpenMP (8 threads),8,8,6,714.579,656.454,828.366,8.4,1.068,13.34
+separate-openmp-kernel-profile,C++ Kernel (1 thread),1,1,5000,18.44,17.356,19.175,271151.8,1.0,100.0
+separate-openmp-kernel-profile,C++ Kernel (2 threads),2,2,5000,13.271,9.598,15.841,376760.1,1.389,69.47
+separate-openmp-kernel-profile,C++ Kernel (4 threads),4,4,5000,8.345,5.018,10.348,599163.9,2.21,55.24
+separate-openmp-kernel-profile,C++ Kernel (8 threads),8,8,5000,16.129,12.675,18.193,309994.9,1.143,14.29

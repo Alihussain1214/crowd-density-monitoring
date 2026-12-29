@@ -1,0 +1,49 @@
+{
+  "frame_index": 0,
+  "filename": "frame_000001.jpg",
+  "image_width": 1280,
+  "image_height": 720,
+  "total_people": 5,
+  "overall_raw_density": 5.43e-06,
+  "overall_density": 0.54,
+  "overall_level": "Low",
+  "grid": {
+    "rows": 2,
+    "columns": 2
+  },
+  "thread_id": 0,
+  "regions": [
+    {
+      "region_name": "Top Left",
+      "people_count": 3,
+      "area_pixels": 230400,
+      "raw_density": 1.302e-05,
+      "normalized_density": 1.3,
+      "density_level": "Low"
+    },
+    {
+      "region_name": "Top Right",
+      "people_count": 2,
+      "area_pixels": 230400,
+      "raw_density": 8.68e-06,
+      "normalized_density": 0.87,
+      "density_level": "Low"
+    },
+    {
+      "region_name": "Bottom Left",
+      "people_count": 0,
+      "area_pixels": 230400,
+      "raw_density": 0.0,
+      "normalized_density": 0.0,
+      "density_level": "Low"
+    },
+    {
+      "region_name": "Bottom Right",
+      "people_count": 0,
+      "area_pixels": 230400,
+      "raw_density": 0.0,
+      "normalized_density": 0.0,
+      "density_level": "Low"
+    }
+  ]
+}

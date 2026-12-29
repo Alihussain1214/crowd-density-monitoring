@@ -1,0 +1,68 @@
+{
+  "total_frames_processed": 6,
+  "total_visualizations_generated": 6,
+  "total_heatmaps_generated": 6,
+  "frames_with_zero_people": 6,
+  "frames_with_people": 0,
+  "overall_processing_time_ms": 431.093,
+  "output_directories": {
+    "visualizations": "data/visualization_results",
+    "heatmaps": "data/heatmaps"
+  },
+  "frames": [
+    {
+      "filename": "frame_000001.jpg",
+      "total_people": 0,
+      "overall_level": "Low",
+      "visualization_path": "data/visualization_results/frame_000001_visualized.jpg",
+      "heatmap_path": "data/heatmaps/frame_000001_heatmap.jpg",
+      "has_hotspots": false,
+      "processing_time_ms": 175.293
+    },
+    {
+      "filename": "frame_000002.jpg",
+      "total_people": 0,
+      "overall_level": "Low",
+      "visualization_path": "data/visualization_results/frame_000002_visualized.jpg",
+      "heatmap_path": "data/heatmaps/frame_000002_heatmap.jpg",
+      "has_hotspots": false,
+      "processing_time_ms": 70.948
+    },
+    {
+      "filename": "frame_000003.jpg",
+      "total_people": 0,
+      "overall_level": "Low",
+      "visualization_path": "data/visualization_results/frame_000003_visualized.jpg",
+      "heatmap_path": "data/heatmaps/frame_000003_heatmap.jpg",
+      "has_hotspots": false,
+      "processing_time_ms": 44.899
+    },
+    {
+      "filename": "frame_000004.jpg",
+      "total_people": 0,
+      "overall_level": "Low",
+      "visualization_path": "data/visualization_results/frame_000004_visualized.jpg",
+      "heatmap_path": "data/heatmaps/frame_000004_heatmap.jpg",
+      "has_hotspots": false,
+      "processing_time_ms": 45.962
+    },
+    {
+      "filename": "frame_000005.jpg",
+      "total_people": 0,
+      "overall_level": "Low",
+      "visualization_path": "data/visualization_results/frame_000005_visualized.jpg",
+      "heatmap_path": "data/heatmaps/frame_000005_heatmap.jpg",
+      "has_hotspots": false,
+      "processing_time_ms": 47.942
+    },
+    {
+      "filename": "frame_000006.jpg",
+      "total_people": 0,
+      "overall_level": "Low",
+      "visualization_path": "data/visualization_results/frame_000006_visualized.jpg",
+      "heatmap_path": "data/heatmaps/frame_000006_heatmap.jpg",
+      "has_hotspots": false,
+      "processing_time_ms": 44.827
+    }
+  ]
+}

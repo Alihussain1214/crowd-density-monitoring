@@ -1,0 +1,133 @@
+{
+  "filename": "frame_000016.jpg",
+  "image_path": "/mnt/e/crowd-density-monitoring/data/dashboard_runs/20261222_091122_350762_mpi/frames/frame_000016.jpg",
+  "person_count": 9,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.863,
+      "bbox": {
+        "x1": 992,
+        "y1": 19,
+        "x2": 1188,
+        "y2": 511
+      },
+      "track_id": 4
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.815,
+      "bbox": {
+        "x1": 877,
+        "y1": 65,
+        "x2": 1000,
+        "y2": 493
+      },
+      "track_id": 6
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.6514,
+      "bbox": {
+        "x1": 1137,
+        "y1": 49,
+        "x2": 1235,
+        "y2": 495
+      },
+      "track_id": 15
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.8823,
+      "bbox": {
+        "x1": 74,
+        "y1": 0,
+        "x2": 358,
+        "y2": 702
+      },
+      "track_id": 8
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.8706,
+      "bbox": {
+        "x1": 531,
+        "y1": 42,
+        "x2": 697,
+        "y2": 519
+      },
+      "track_id": 1
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.8706,
+      "bbox": {
+        "x1": 334,
+        "y1": 0,
+        "x2": 517,
+        "y2": 540
+      },
+      "track_id": 2
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.6343,
+      "bbox": {
+        "x1": 1209,
+        "y1": 103,
+        "x2": 1279,
+        "y2": 397
+      },
+      "track_id": 19
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.799,
+      "bbox": {
+        "x1": 715,
+        "y1": 92,
+        "x2": 827,
+        "y2": 422
+      },
+      "track_id": 3
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.7754,
+      "bbox": {
+        "x1": 803,
+        "y1": 73,
+        "x2": 894,
+        "y2": 414
+      },
+      "track_id": 9
+    }
+  ],
+  "track_ids": [
+    4,
+    6,
+    15,
+    8,
+    1,
+    2,
+    19,
+    3,
+    9
+  ],
+  "tracking_enabled": true,
+  "tracking_method": "ByteTrack (Ultralytics)",
+  "tracking_error": "",
+  "annotated_image_path": "/mnt/e/crowd-density-monitoring/data/dashboard_runs/20261222_091122_350762_mpi/detections/frame_000016_detected.jpg",
+  "inference_time_ms": 47.26,
+  "device": "cpu",
+  "confidence_threshold": 0.6
+}

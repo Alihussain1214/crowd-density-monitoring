@@ -1,0 +1,26 @@
+{
+  "processing_mode": "OpenMP",
+  "video_source": "20261222_041412_256701_medium.mp4",
+  "num_frames": 38,
+  "interval": 16,
+  "confidence_threshold": 0.45,
+  "tracking_enabled": true,
+  "tracking_method": "ByteTrack (Ultralytics)",
+  "unique_people_tracked": 18,
+  "avg_people_per_frame": 8.71,
+  "peak_crowd_count": 11,
+  "total_person_detections": 331,
+  "fps": 1.71,
+  "timings_ms": {
+    "full_pipeline_wall_clock": 22210.272
+  },
+  "workers": {
+    "mpi_processes": 1,
+    "omp_threads": 8,
+    "total_workers": 8
+  },
+  "output_root": "/mnt/e/crowd-density-monitoring/data/dashboard_runs/20261222_070359_115002_openmp",
+  "openmp_compute_time_ms": 3.503261,
+  "openmp_bridge_wall_time_ms": 55.926,
+  "actual_threads_used": 8
+}

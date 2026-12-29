@@ -1,0 +1,107 @@
+{
+  "filename": "frame_000035.jpg",
+  "image_path": "/mnt/e/crowd-density-monitoring/data/dashboard_runs/20261222_040508_521827_openmp/frames/frame_000035.jpg",
+  "person_count": 7,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.916,
+      "bbox": {
+        "x1": 833,
+        "y1": 1,
+        "x2": 1064,
+        "y2": 558
+      },
+      "track_id": 4
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.8686,
+      "bbox": {
+        "x1": 1059,
+        "y1": 9,
+        "x2": 1223,
+        "y2": 541
+      },
+      "track_id": 12
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.9037,
+      "bbox": {
+        "x1": 459,
+        "y1": 0,
+        "x2": 697,
+        "y2": 565
+      },
+      "track_id": 11
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.8335,
+      "bbox": {
+        "x1": 79,
+        "y1": 1,
+        "x2": 295,
+        "y2": 612
+      },
+      "track_id": 18
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.8501,
+      "bbox": {
+        "x1": 0,
+        "y1": 1,
+        "x2": 103,
+        "y2": 514
+      },
+      "track_id": 28
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.8166,
+      "bbox": {
+        "x1": 322,
+        "y1": 122,
+        "x2": 410,
+        "y2": 421
+      },
+      "track_id": 30
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.763,
+      "bbox": {
+        "x1": 397,
+        "y1": 78,
+        "x2": 502,
+        "y2": 432
+      },
+      "track_id": 5
+    }
+  ],
+  "track_ids": [
+    4,
+    12,
+    11,
+    18,
+    28,
+    30,
+    5
+  ],
+  "tracking_enabled": true,
+  "tracking_method": "ByteTrack (Ultralytics)",
+  "tracking_error": "",
+  "annotated_image_path": "/mnt/e/crowd-density-monitoring/data/dashboard_runs/20261222_040508_521827_openmp/detections/frame_000035_detected.jpg",
+  "inference_time_ms": 55.42,
+  "device": "cpu",
+  "confidence_threshold": 0.4
+}

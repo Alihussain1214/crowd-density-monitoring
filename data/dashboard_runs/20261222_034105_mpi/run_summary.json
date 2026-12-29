@@ -1,0 +1,56 @@
+{
+  "processing_mode": "MPI",
+  "video_source": "synthetic_test.mp4",
+  "num_frames": 5,
+  "total_people_detected": 0,
+  "compile_time_ms": 0.0,
+  "model_load_time_ms": 143.516,
+  "world_size": 4,
+  "total_frames_processed": 5,
+  "rank_stats": [
+    {
+      "rank": 0,
+      "frames_assigned": 2,
+      "frames_processed": 2,
+      "compute_time_ms": 0.000713
+    },
+    {
+      "rank": 1,
+      "frames_assigned": 1,
+      "frames_processed": 1,
+      "compute_time_ms": 0.004381
+    },
+    {
+      "rank": 2,
+      "frames_assigned": 1,
+      "frames_processed": 1,
+      "compute_time_ms": 0.005094
+    },
+    {
+      "rank": 3,
+      "frames_assigned": 1,
+      "frames_processed": 1,
+      "compute_time_ms": 0.004584
+    }
+  ],
+  "mpi_bcast_time_ms": 0.001732,
+  "mpi_scatter_time_ms": 0.102894,
+  "mpi_compute_time_ms": 0.005094,
+  "mpi_gather_time_ms": 0.07661,
+  "mpi_comm_time_ms": 0.181236,
+  "mpi_total_time_ms": 0.556338,
+  "mpi_bridge_wall_time_ms": 462.556,
+  "oversubscribe_used": false,
+  "timings_ms": {
+    "video_open": 10.33,
+    "frame_extraction": 56.948,
+    "yolo_detection_and_load": 536.818,
+    "mpi_density_bridge": 462.556,
+    "density_json_save": 23.28,
+    "visualization_heatmap_save": 125.092,
+    "sum_of_stages": 1215.024,
+    "unattributed_overhead": 15.383,
+    "full_pipeline_wall_clock": 1230.407
+  },
+  "output_root": "/mnt/e/crowd-density-monitoring/data/dashboard_runs/20261222_034105_mpi"
+}

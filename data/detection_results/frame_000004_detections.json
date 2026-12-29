@@ -1,0 +1,10 @@
+{
+  "filename": "frame_000004.jpg",
+  "image_path": "data/extracted_frames/frame_000004.jpg",
+  "person_count": 0,
+  "detections": [],
+  "annotated_image_path": "data/detection_results/frame_000004_detected.jpg",
+  "inference_time_ms": 68.16,
+  "device": "cpu",
+  "confidence_threshold": 0.4
+}

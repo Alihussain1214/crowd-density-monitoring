@@ -1,0 +1,12 @@
+{
+  "processing_mode": "Sequential",
+  "video_source": "20261221_195229_istockphoto-2188359197-640_adpp_is.mp4",
+  "num_frames": 35,
+  "total_people_detected": 2,
+  "interval": 15,
+  "confidence_threshold": 0.4,
+  "timings_ms": {
+    "full_pipeline_wall_clock": 12175.594
+  },
+  "output_root": "/mnt/e/crowd-density-monitoring/data/dashboard_runs/20261221_195235_sequential"
+}

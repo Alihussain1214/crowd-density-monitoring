@@ -1,0 +1,22 @@
+scope,mode,mpi_processes,omp_threads,total_workers,frames_processed,avg_time_ms,min_time_ms,max_time_ms,comm_time_ms,compute_time_ms,fps,speedup,efficiency_percent
+stage7-sequential-baseline,Sequential (Stage 7),1,1,1,6,762.833,762.833,762.833,0.0,,7.87,1.0,100.0
+stage8-openmp-best,OpenMP (8 threads),1,8,8,6,714.579,656.454,828.366,0.0,10.089463,8.4,1.068,13.34
+stage9-mpi-best,MPI (4 procs),4,1,4,6,823.124,812.577,830.604,0.130127,0.007115,7.29,0.927,23.17
+end-to-end-pipeline,Hybrid (1P×1T),1,1,1,6,832.901,771.697,954.541,0.006441,0.01465,7.2,0.916,91.59
+end-to-end-pipeline,Hybrid (1P×2T),1,2,2,6,769.868,766.695,772.017,0.005038,2.090004,7.79,0.991,49.54
+end-to-end-pipeline,Hybrid (1P×4T),1,4,4,6,768.022,762.314,778.263,0.006912,0.588845,7.81,0.993,24.83
+end-to-end-pipeline,Hybrid (1P×8T),1,8,8,6,777.941,766.214,795.967,0.00483,0.778837,7.71,0.981,12.26
+end-to-end-pipeline,Hybrid (2P×2T),2,2,4,6,775.488,764.444,789.746,0.045539,1.143272,7.74,0.984,24.59
+end-to-end-pipeline,Hybrid (2P×4T),2,4,8,6,804.013,771.479,856.844,0.053168,0.582646,7.46,0.949,11.86
+end-to-end-pipeline,Hybrid (4P×1T),4,1,4,6,806.205,801.886,812.054,0.796569,0.014022,7.44,0.946,23.66
+end-to-end-pipeline,Hybrid (4P×2T),4,2,8,6,800.987,797.334,803.197,1.217031,1.755215,7.49,0.952,11.9
+end-to-end-pipeline,Hybrid (4P×4T),4,4,16,6,811.831,806.012,818.009,5.282,13.703581,7.39,0.94,5.87
+separate-hybrid-kernel-profile,Hybrid Kernel (1P×1T),1,1,1,5000,17.273,16.89,17.802,3.958,1.328,289471.7,1.0,100.0
+separate-hybrid-kernel-profile,Hybrid Kernel (1P×2T),1,2,2,5000,17.42,16.909,18.16,4.252,1.026,287020.3,0.992,49.58
+separate-hybrid-kernel-profile,Hybrid Kernel (1P×4T),1,4,4,5000,19.736,18.708,20.897,4.59,1.522,253348.9,0.875,21.88
+separate-hybrid-kernel-profile,Hybrid Kernel (1P×8T),1,8,8,5000,19.753,18.803,20.631,4.949,2.311,253120.7,0.874,10.93
+separate-hybrid-kernel-profile,Hybrid Kernel (2P×2T),2,2,4,5000,15.862,15.547,16.387,2.98,0.856,315209.0,1.089,27.22
+separate-hybrid-kernel-profile,Hybrid Kernel (2P×4T),2,4,8,5000,17.123,15.899,19.191,3.381,1.26,292002.2,1.009,12.61
+separate-hybrid-kernel-profile,Hybrid Kernel (4P×1T),4,1,4,5000,19.349,14.958,25.335,3.394,0.739,258409.9,0.893,22.32
+separate-hybrid-kernel-profile,Hybrid Kernel (4P×2T),4,2,8,5000,17.633,15.945,20.462,3.822,1.723,283565.0,0.98,12.24
+separate-hybrid-kernel-profile,Hybrid Kernel (4P×4T),4,4,16,5000,29.48,27.065,31.378,3.631,14.094,169607.7,0.586,3.66

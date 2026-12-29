@@ -1,0 +1,14 @@
+scope,mode,processes_or_threads,frames_processed,avg_time_ms,min_time_ms,max_time_ms,comm_time_ms,compute_time_ms,fps,speedup,efficiency_percent
+stage7-sequential-baseline,Sequential (Stage 7),1,6,762.833,762.833,762.833,0.0,,7.87,1.0,100.0
+stage8-openmp-baseline,OpenMP (1 thread),1,6,1070.887,841.579,1514.923,0.0,0.020206,5.6,0.712,71.23
+stage8-openmp-baseline,OpenMP (2 threads),2,6,820.477,766.789,853.174,0.0,0.324793,7.31,0.93,46.49
+stage8-openmp-baseline,OpenMP (4 threads),4,6,738.499,668.614,829.36,0.0,0.787652,8.12,1.033,25.82
+stage8-openmp-baseline,OpenMP (8 threads),8,6,714.579,656.454,828.366,0.0,10.089463,8.4,1.068,13.34
+end-to-end-pipeline,MPI (1 proc),1,6,831.96,779.61,931.124,0.00825,0.000768,7.21,0.917,91.69
+end-to-end-pipeline,MPI (2 procs),2,6,842.881,819.166,858.724,0.053698,0.011906,7.12,0.905,45.25
+end-to-end-pipeline,MPI (4 procs),4,6,823.124,812.577,830.604,0.130127,0.007115,7.29,0.927,23.17
+end-to-end-pipeline,MPI (8 procs),8,6,910.45,880.381,925.69,2.266021,0.012418,6.59,0.838,10.47
+separate-mpi-kernel-profile,MPI Kernel (1 proc),1,5000,17.956,17.476,18.876,4.156,1.689,278452.6,1.0,100.0
+separate-mpi-kernel-profile,MPI Kernel (2 procs),2,5000,17.538,15.213,21.87,3.268,0.769,285102.0,1.024,51.19
+separate-mpi-kernel-profile,MPI Kernel (4 procs),4,5000,17.679,14.714,22.776,2.552,0.745,282818.0,1.016,25.39
+separate-mpi-kernel-profile,MPI Kernel (8 procs),8,5000,41.186,38.001,46.522,4.456,0.57,121400.2,0.436,5.45

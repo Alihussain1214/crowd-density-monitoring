@@ -1,0 +1,577 @@
+{
+  "project_name": "Crowd Density Monitoring System Using Hybrid Parallel Computing",
+  "stage": "Stage 9 \u2014 MPI Distributed Processing Benchmark",
+  "benchmark_datetime_utc": "2026-12-21T18:47:57.615874+00:00",
+  "processing_mode": "MPI",
+  "binary_path": "/mnt/e/crowd-density-monitoring/cpp/build/mpi_processor",
+  "compile_time_ms": 3713.378,
+  "process_counts_tested": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "repetitions": 3,
+  "cold_start_separate": {
+    "compile_time_ms": 3713.378,
+    "model_load_time_ms": 17798.94,
+    "warmup_inference_time_ms": 512.243
+  },
+  "stage7_sequential_baseline": {
+    "source_file": "results/benchmarks/sequential_benchmark.json",
+    "num_frames": 6,
+    "total_pipeline_time_ms": 762.833,
+    "fps": 7.87
+  },
+  "stage8_openmp_baseline": {
+    "source_file": "results/benchmarks/openmp_benchmark.json",
+    "best_end_to_end_mode": "OpenMP (8 threads)",
+    "best_end_to_end_avg_ms": 714.579,
+    "end_to_end_rows": [
+      {
+        "scope": "end-to-end-pipeline",
+        "mode": "OpenMP (1 thread)",
+        "requested_threads": 1,
+        "max_threads_available": 1,
+        "actual_threads_used": 1,
+        "frames_processed": 6,
+        "repetitions": 3,
+        "avg_time_ms": 1070.887,
+        "min_time_ms": 841.579,
+        "max_time_ms": 1514.923,
+        "fps": 5.6,
+        "speedup_vs_sequential": 0.712,
+        "efficiency_percent": 71.23,
+        "slower_than_sequential": true,
+        "avg_openmp_bridge_ms": 12.223,
+        "avg_cpp_compute_ms": 0.020206,
+        "total_people_detected": 0,
+        "last_run_stage_timings_ms": {
+          "video_open": 17.269,
+          "frame_extraction": 172.463,
+          "yolo_detection_and_load": 601.51,
+          "openmp_density_bridge": 10.842,
+          "density_json_save": 1.119,
+          "visualization_heatmap_save": 16.218,
+          "sum_of_stages": 819.42,
+          "unattributed_overhead": 22.159,
+          "full_pipeline_wall_clock": 841.579
+        }
+      },
+      {
+        "scope": "end-to-end-pipeline",
+        "mode": "OpenMP (2 threads)",
+        "requested_threads": 2,
+        "max_threads_available": 1,
+        "actual_threads_used": 2,
+        "frames_processed": 6,
+        "repetitions": 3,
+        "avg_time_ms": 820.477,
+        "min_time_ms": 766.789,
+        "max_time_ms": 853.174,
+        "fps": 7.31,
+        "speedup_vs_sequential": 0.93,
+        "efficiency_percent": 46.49,
+        "slower_than_sequential": true,
+        "avg_openmp_bridge_ms": 12.629,
+        "avg_cpp_compute_ms": 0.324793,
+        "total_people_detected": 0,
+        "last_run_stage_timings_ms": {
+          "video_open": 19.348,
+          "frame_extraction": 104.317,
+          "yolo_detection_and_load": 591.211,
+          "openmp_density_bridge": 11.482,
+          "density_json_save": 1.329,
+          "visualization_heatmap_save": 16.764,
+          "sum_of_stages": 744.452,
+          "unattributed_overhead": 22.337,
+          "full_pipeline_wall_clock": 766.789
+        }
+      },
+      {
+        "scope": "end-to-end-pipeline",
+        "mode": "OpenMP (4 threads)",
+        "requested_threads": 4,
+        "max_threads_available": 1,
+        "actual_threads_used": 4,
+        "frames_processed": 6,
+        "repetitions": 3,
+        "avg_time_ms": 738.499,
+        "min_time_ms": 668.614,
+        "max_time_ms": 829.36,
+        "fps": 8.12,
+        "speedup_vs_sequential": 1.033,
+        "efficiency_percent": 25.82,
+        "slower_than_sequential": false,
+        "avg_openmp_bridge_ms": 14.455,
+        "avg_cpp_compute_ms": 0.787652,
+        "total_people_detected": 0,
+        "last_run_stage_timings_ms": {
+          "video_open": 20.154,
+          "frame_extraction": 81.252,
+          "yolo_detection_and_load": 546.013,
+          "openmp_density_bridge": 19.824,
+          "density_json_save": 1.772,
+          "visualization_heatmap_save": 26.567,
+          "sum_of_stages": 695.582,
+          "unattributed_overhead": 21.941,
+          "full_pipeline_wall_clock": 717.522
+        }
+      },
+      {
+        "scope": "end-to-end-pipeline",
+        "mode": "OpenMP (8 threads)",
+        "requested_threads": 8,
+        "max_threads_available": 1,
+        "actual_threads_used": 8,
+        "frames_processed": 6,
+        "repetitions": 3,
+        "avg_time_ms": 714.579,
+        "min_time_ms": 656.454,
+        "max_time_ms": 828.366,
+        "fps": 8.4,
+        "speedup_vs_sequential": 1.068,
+        "efficiency_percent": 13.34,
+        "slower_than_sequential": false,
+        "avg_openmp_bridge_ms": 19.759,
+        "avg_cpp_compute_ms": 10.089463,
+        "total_people_detected": 0,
+        "last_run_stage_timings_ms": {
+          "video_open": 10.028,
+          "frame_extraction": 60.911,
+          "yolo_detection_and_load": 532.095,
+          "openmp_density_bridge": 20.743,
+          "density_json_save": 1.207,
+          "visualization_heatmap_save": 16.585,
+          "sum_of_stages": 641.569,
+          "unattributed_overhead": 17.35,
+          "full_pipeline_wall_clock": 658.918
+        }
+      }
+    ]
+  },
+  "end_to_end_mpi_results": [
+    {
+      "scope": "end-to-end-pipeline",
+      "mode": "MPI (1 proc)",
+      "world_size": 1,
+      "oversubscribe_used": false,
+      "frames_processed": 6,
+      "repetitions": 3,
+      "avg_time_ms": 831.96,
+      "min_time_ms": 779.61,
+      "max_time_ms": 931.124,
+      "fps": 7.21,
+      "speedup_vs_sequential": 0.917,
+      "efficiency_percent": 91.69,
+      "slower_than_sequential": true,
+      "slower_than_best_openmp": true,
+      "avg_mpi_bridge_ms": 346.305,
+      "avg_mpi_comm_ms": 0.00825,
+      "avg_mpi_compute_ms": 0.000768,
+      "avg_mpi_internal_total_ms": 0.421379,
+      "total_people_detected": 0,
+      "last_rank_stats": [
+        {
+          "rank": 0,
+          "frames_assigned": 6,
+          "frames_processed": 6,
+          "compute_time_ms": 0.000701
+        }
+      ],
+      "last_run_stage_timings_ms": {
+        "video_open": 6.584,
+        "frame_extraction": 30.526,
+        "yolo_detection_and_load": 381.073,
+        "mpi_density_bridge": 345.191,
+        "density_json_save": 1.28,
+        "visualization_heatmap_save": 11.006,
+        "sum_of_stages": 775.66,
+        "unattributed_overhead": 9.485,
+        "full_pipeline_wall_clock": 785.145
+      }
+    },
+    {
+      "scope": "end-to-end-pipeline",
+      "mode": "MPI (2 procs)",
+      "world_size": 2,
+      "oversubscribe_used": false,
+      "frames_processed": 6,
+      "repetitions": 3,
+      "avg_time_ms": 842.881,
+      "min_time_ms": 819.166,
+      "max_time_ms": 858.724,
+      "fps": 7.12,
+      "speedup_vs_sequential": 0.905,
+      "efficiency_percent": 45.25,
+      "slower_than_sequential": true,
+      "slower_than_best_openmp": true,
+      "avg_mpi_bridge_ms": 362.448,
+      "avg_mpi_comm_ms": 0.053698,
+      "avg_mpi_compute_ms": 0.011906,
+      "avg_mpi_internal_total_ms": 0.430026,
+      "total_people_detected": 0,
+      "last_rank_stats": [
+        {
+          "rank": 0,
+          "frames_assigned": 3,
+          "frames_processed": 3,
+          "compute_time_ms": 0.001201
+        },
+        {
+          "rank": 1,
+          "frames_assigned": 3,
+          "frames_processed": 3,
+          "compute_time_ms": 0.025709
+        }
+      ],
+      "last_run_stage_timings_ms": {
+        "video_open": 7.569,
+        "frame_extraction": 35.207,
+        "yolo_detection_and_load": 389.312,
+        "mpi_density_bridge": 363.421,
+        "density_json_save": 1.292,
+        "visualization_heatmap_save": 12.846,
+        "sum_of_stages": 809.647,
+        "unattributed_overhead": 9.519,
+        "full_pipeline_wall_clock": 819.166
+      }
+    },
+    {
+      "scope": "end-to-end-pipeline",
+      "mode": "MPI (4 procs)",
+      "world_size": 4,
+      "oversubscribe_used": false,
+      "frames_processed": 6,
+      "repetitions": 3,
+      "avg_time_ms": 823.124,
+      "min_time_ms": 812.577,
+      "max_time_ms": 830.604,
+      "fps": 7.29,
+      "speedup_vs_sequential": 0.927,
+      "efficiency_percent": 23.17,
+      "slower_than_sequential": true,
+      "slower_than_best_openmp": true,
+      "avg_mpi_bridge_ms": 375.935,
+      "avg_mpi_comm_ms": 0.130127,
+      "avg_mpi_compute_ms": 0.007115,
+      "avg_mpi_internal_total_ms": 0.479315,
+      "total_people_detected": 0,
+      "last_rank_stats": [
+        {
+          "rank": 0,
+          "frames_assigned": 2,
+          "frames_processed": 2,
+          "compute_time_ms": 0.000501
+        },
+        {
+          "rank": 1,
+          "frames_assigned": 2,
+          "frames_processed": 2,
+          "compute_time_ms": 0.004309
+        },
+        {
+          "rank": 2,
+          "frames_assigned": 1,
+          "frames_processed": 1,
+          "compute_time_ms": 0.005009
+        },
+        {
+          "rank": 3,
+          "frames_assigned": 1,
+          "frames_processed": 1,
+          "compute_time_ms": 0.004007
+        }
+      ],
+      "last_run_stage_timings_ms": {
+        "video_open": 7.758,
+        "frame_extraction": 31.243,
+        "yolo_detection_and_load": 385.999,
+        "mpi_density_bridge": 377.699,
+        "density_json_save": 0.917,
+        "visualization_heatmap_save": 13.674,
+        "sum_of_stages": 817.289,
+        "unattributed_overhead": 8.902,
+        "full_pipeline_wall_clock": 826.191
+      }
+    },
+    {
+      "scope": "end-to-end-pipeline",
+      "mode": "MPI (8 procs)",
+      "world_size": 8,
+      "oversubscribe_used": true,
+      "frames_processed": 6,
+      "repetitions": 3,
+      "avg_time_ms": 910.45,
+      "min_time_ms": 880.381,
+      "max_time_ms": 925.69,
+      "fps": 6.59,
+      "speedup_vs_sequential": 0.838,
+      "efficiency_percent": 10.47,
+      "slower_than_sequential": true,
+      "slower_than_best_openmp": true,
+      "avg_mpi_bridge_ms": 472.955,
+      "avg_mpi_comm_ms": 2.266021,
+      "avg_mpi_compute_ms": 0.012418,
+      "avg_mpi_internal_total_ms": 2.857498,
+      "total_people_detected": 0,
+      "last_rank_stats": [
+        {
+          "rank": 0,
+          "frames_assigned": 1,
+          "frames_processed": 1,
+          "compute_time_ms": 0.0006
+        },
+        {
+          "rank": 1,
+          "frames_assigned": 1,
+          "frames_processed": 1,
+          "compute_time_ms": 0.009913
+        },
+        {
+          "rank": 2,
+          "frames_assigned": 1,
+          "frames_processed": 1,
+          "compute_time_ms": 0.010514
+        },
+        {
+          "rank": 3,
+          "frames_assigned": 1,
+          "frames_processed": 1,
+          "compute_time_ms": 0.010113
+        },
+        {
+          "rank": 4,
+          "frames_assigned": 1,
+          "frames_processed": 1,
+          "compute_time_ms": 0.011014
+        },
+        {
+          "rank": 5,
+          "frames_assigned": 1,
+          "frames_processed": 1,
+          "compute_time_ms": 0.00781
+        },
+        {
+          "rank": 6,
+          "frames_assigned": 0,
+          "frames_processed": 0,
+          "compute_time_ms": 0.005207
+        },
+        {
+          "rank": 7,
+          "frames_assigned": 0,
+          "frames_processed": 0,
+          "compute_time_ms": 0.0001
+        }
+      ],
+      "last_run_stage_timings_ms": {
+        "video_open": 6.967,
+        "frame_extraction": 29.719,
+        "yolo_detection_and_load": 362.581,
+        "mpi_density_bridge": 458.984,
+        "density_json_save": 0.901,
+        "visualization_heatmap_save": 11.74,
+        "sum_of_stages": 870.892,
+        "unattributed_overhead": 9.489,
+        "full_pipeline_wall_clock": 880.381
+      }
+    }
+  ],
+  "separate_mpi_kernel_profile": {
+    "num_frames": 5000,
+    "people_per_frame": 25,
+    "total_detections": 125000,
+    "rows": [
+      {
+        "scope": "separate-mpi-kernel-profile",
+        "mode": "MPI Kernel (1 proc)",
+        "world_size": 1,
+        "oversubscribe_used": false,
+        "frames_processed": 5000,
+        "people_per_frame": 25,
+        "repetitions": 3,
+        "avg_time_ms": 17.956,
+        "min_time_ms": 17.476,
+        "max_time_ms": 18.876,
+        "avg_compute_time_ms": 1.689,
+        "avg_comm_time_ms": 4.156,
+        "comm_share_percent": 23.15,
+        "fps": 278452.6,
+        "speedup_vs_1p_total": 1.0,
+        "efficiency_vs_1p_total_percent": 100.0,
+        "speedup_vs_1p_compute": 1.0,
+        "efficiency_vs_1p_compute_percent": 100.0,
+        "avg_bridge_roundtrip_ms": 951.704,
+        "last_rank_stats": [
+          {
+            "rank": 0,
+            "frames_assigned": 5000,
+            "frames_processed": 5000,
+            "compute_time_ms": 1.467292
+          }
+        ]
+      },
+      {
+        "scope": "separate-mpi-kernel-profile",
+        "mode": "MPI Kernel (2 procs)",
+        "world_size": 2,
+        "oversubscribe_used": false,
+        "frames_processed": 5000,
+        "people_per_frame": 25,
+        "repetitions": 3,
+        "avg_time_ms": 17.538,
+        "min_time_ms": 15.213,
+        "max_time_ms": 21.87,
+        "avg_compute_time_ms": 0.769,
+        "avg_comm_time_ms": 3.268,
+        "comm_share_percent": 18.63,
+        "fps": 285102.0,
+        "speedup_vs_1p_total": 1.024,
+        "efficiency_vs_1p_total_percent": 51.19,
+        "speedup_vs_1p_compute": 2.196,
+        "efficiency_vs_1p_compute_percent": 109.82,
+        "avg_bridge_roundtrip_ms": 973.916,
+        "last_rank_stats": [
+          {
+            "rank": 0,
+            "frames_assigned": 2500,
+            "frames_processed": 2500,
+            "compute_time_ms": 0.77255
+          },
+          {
+            "rank": 1,
+            "frames_assigned": 2500,
+            "frames_processed": 2500,
+            "compute_time_ms": 0.759445
+          }
+        ]
+      },
+      {
+        "scope": "separate-mpi-kernel-profile",
+        "mode": "MPI Kernel (4 procs)",
+        "world_size": 4,
+        "oversubscribe_used": false,
+        "frames_processed": 5000,
+        "people_per_frame": 25,
+        "repetitions": 3,
+        "avg_time_ms": 17.679,
+        "min_time_ms": 14.714,
+        "max_time_ms": 22.776,
+        "avg_compute_time_ms": 0.745,
+        "avg_comm_time_ms": 2.552,
+        "comm_share_percent": 14.44,
+        "fps": 282818.0,
+        "speedup_vs_1p_total": 1.016,
+        "efficiency_vs_1p_total_percent": 25.39,
+        "speedup_vs_1p_compute": 2.265,
+        "efficiency_vs_1p_compute_percent": 56.63,
+        "avg_bridge_roundtrip_ms": 1075.309,
+        "last_rank_stats": [
+          {
+            "rank": 0,
+            "frames_assigned": 1250,
+            "frames_processed": 1250,
+            "compute_time_ms": 0.946917
+          },
+          {
+            "rank": 1,
+            "frames_assigned": 1250,
+            "frames_processed": 1250,
+            "compute_time_ms": 0.890697
+          },
+          {
+            "rank": 2,
+            "frames_assigned": 1250,
+            "frames_processed": 1250,
+            "compute_time_ms": 1.056052
+          },
+          {
+            "rank": 3,
+            "frames_assigned": 1250,
+            "frames_processed": 1250,
+            "compute_time_ms": 0.954418
+          }
+        ]
+      },
+      {
+        "scope": "separate-mpi-kernel-profile",
+        "mode": "MPI Kernel (8 procs)",
+        "world_size": 8,
+        "oversubscribe_used": true,
+        "frames_processed": 5000,
+        "people_per_frame": 25,
+        "repetitions": 3,
+        "avg_time_ms": 41.186,
+        "min_time_ms": 38.001,
+        "max_time_ms": 46.522,
+        "avg_compute_time_ms": 0.57,
+        "avg_comm_time_ms": 4.456,
+        "comm_share_percent": 10.82,
+        "fps": 121400.2,
+        "speedup_vs_1p_total": 0.436,
+        "efficiency_vs_1p_total_percent": 5.45,
+        "speedup_vs_1p_compute": 2.962,
+        "efficiency_vs_1p_compute_percent": 37.03,
+        "avg_bridge_roundtrip_ms": 1527.379,
+        "last_rank_stats": [
+          {
+            "rank": 0,
+            "frames_assigned": 625,
+            "frames_processed": 625,
+            "compute_time_ms": 0.483922
+          },
+          {
+            "rank": 1,
+            "frames_assigned": 625,
+            "frames_processed": 625,
+            "compute_time_ms": 0.453072
+          },
+          {
+            "rank": 2,
+            "frames_assigned": 625,
+            "frames_processed": 625,
+            "compute_time_ms": 0.49171
+          },
+          {
+            "rank": 3,
+            "frames_assigned": 625,
+            "frames_processed": 625,
+            "compute_time_ms": 0.54133
+          },
+          {
+            "rank": 4,
+            "frames_assigned": 625,
+            "frames_processed": 625,
+            "compute_time_ms": 0.587756
+          },
+          {
+            "rank": 5,
+            "frames_assigned": 625,
+            "frames_processed": 625,
+            "compute_time_ms": 0.53524
+          },
+          {
+            "rank": 6,
+            "frames_assigned": 625,
+            "frames_processed": 625,
+            "compute_time_ms": 0.445984
+          },
+          {
+            "rank": 7,
+            "frames_assigned": 625,
+            "frames_processed": 625,
+            "compute_time_ms": 0.474837
+          }
+        ]
+      }
+    ]
+  },
+  "notes": "Pure OpenMPI (no OpenMP, no hybrid). 8-process runs used --oversubscribe because the CPU has 4 physical cores (8 logical threads). Communication overhead (MPI_Bcast + MPI_Scatterv + MPI_Gatherv) is explicitly reported.",
+  "graph_paths": [
+    "/mnt/e/crowd-density-monitoring/results/graphs/sequential_openmp_mpi_comparison.png",
+    "/mnt/e/crowd-density-monitoring/results/graphs/mpi_process_comparison.png",
+    "/mnt/e/crowd-density-monitoring/results/graphs/mpi_speedup.png",
+    "/mnt/e/crowd-density-monitoring/results/graphs/mpi_efficiency.png"
+  ]
+}

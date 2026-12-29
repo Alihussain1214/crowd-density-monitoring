@@ -1,0 +1,120 @@
+{
+  "filename": "frame_000032.jpg",
+  "image_path": "/mnt/e/crowd-density-monitoring/data/dashboard_runs/20261222_040508_521827_openmp/frames/frame_000032.jpg",
+  "person_count": 8,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.9108,
+      "bbox": {
+        "x1": 868,
+        "y1": 2,
+        "x2": 1090,
+        "y2": 543
+      },
+      "track_id": 4
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.8893,
+      "bbox": {
+        "x1": 1078,
+        "y1": 7,
+        "x2": 1229,
+        "y2": 532
+      },
+      "track_id": 12
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.9133,
+      "bbox": {
+        "x1": 392,
+        "y1": 1,
+        "x2": 633,
+        "y2": 575
+      },
+      "track_id": 11
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.8583,
+      "bbox": {
+        "x1": 111,
+        "y1": 1,
+        "x2": 305,
+        "y2": 596
+      },
+      "track_id": 18
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.7248,
+      "bbox": {
+        "x1": 1228,
+        "y1": 118,
+        "x2": 1280,
+        "y2": 407
+      },
+      "track_id": 23
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.7868,
+      "bbox": {
+        "x1": 13,
+        "y1": 5,
+        "x2": 121,
+        "y2": 503
+      },
+      "track_id": 28
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.5831,
+      "bbox": {
+        "x1": 820,
+        "y1": 79,
+        "x2": 932,
+        "y2": 524
+      },
+      "track_id": 7
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.8272,
+      "bbox": {
+        "x1": 603,
+        "y1": 83,
+        "x2": 702,
+        "y2": 416
+      },
+      "track_id": 22
+    }
+  ],
+  "track_ids": [
+    4,
+    12,
+    11,
+    18,
+    23,
+    28,
+    7,
+    22
+  ],
+  "tracking_enabled": true,
+  "tracking_method": "ByteTrack (Ultralytics)",
+  "tracking_error": "",
+  "annotated_image_path": "/mnt/e/crowd-density-monitoring/data/dashboard_runs/20261222_040508_521827_openmp/detections/frame_000032_detected.jpg",
+  "inference_time_ms": 58.85,
+  "device": "cpu",
+  "confidence_threshold": 0.4
+}

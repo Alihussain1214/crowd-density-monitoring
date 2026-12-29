@@ -1,0 +1,55 @@
+{
+  "filename": "frame_000021.jpg",
+  "image_width": 1280,
+  "image_height": 720,
+  "total_people": 10,
+  "overall_raw_density": 1.085e-05,
+  "overall_density": 1.09,
+  "overall_level": "Low",
+  "regions": [
+    {
+      "region_name": "Top Left",
+      "people_count": 4,
+      "area_pixels": 230400,
+      "raw_density": 1.736e-05,
+      "normalized_density": 1.74,
+      "density_level": "Low"
+    },
+    {
+      "region_name": "Top Right",
+      "people_count": 6,
+      "area_pixels": 230400,
+      "raw_density": 2.604e-05,
+      "normalized_density": 2.6,
+      "density_level": "Low"
+    },
+    {
+      "region_name": "Bottom Left",
+      "people_count": 0,
+      "area_pixels": 230400,
+      "raw_density": 0.0,
+      "normalized_density": 0.0,
+      "density_level": "Low"
+    },
+    {
+      "region_name": "Bottom Right",
+      "people_count": 0,
+      "area_pixels": 230400,
+      "raw_density": 0.0,
+      "normalized_density": 0.0,
+      "density_level": "Low"
+    }
+  ],
+  "grid": {
+    "rows": 2,
+    "columns": 2
+  },
+  "thresholds": {
+    "medium_min": 5.0,
+    "high_min": 15.0,
+    "critical_min": 30.0
+  },
+  "processing_time_ms": 0.062,
+  "device": "cpu",
+  "detection_inference_time_ms": 62.97
+}

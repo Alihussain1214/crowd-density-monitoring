@@ -1,0 +1,41 @@
+{
+  "processing_mode": "MPI",
+  "video_source": "20261222_041412_256701_medium.mp4",
+  "num_frames": 38,
+  "interval": 16,
+  "confidence_threshold": 0.6,
+  "tracking_enabled": true,
+  "tracking_method": "ByteTrack (Ultralytics)",
+  "unique_people_tracked": 17,
+  "avg_people_per_frame": 8.05,
+  "peak_crowd_count": 11,
+  "total_person_detections": 306,
+  "fps": 1.9,
+  "timings_ms": {
+    "full_pipeline_wall_clock": 19997.622
+  },
+  "workers": {
+    "mpi_processes": 2,
+    "omp_threads": 1,
+    "total_workers": 2
+  },
+  "output_root": "/mnt/e/crowd-density-monitoring/data/dashboard_runs/20261222_091122_350762_mpi",
+  "mpi_compute_time_ms": 0.0098,
+  "mpi_comm_time_ms": 0.3861,
+  "mpi_bridge_wall_time_ms": 519.311,
+  "world_size": 2,
+  "rank_stats": [
+    {
+      "rank": 0,
+      "frames_assigned": 19,
+      "frames_processed": 19,
+      "compute_time_ms": 0.0034
+    },
+    {
+      "rank": 1,
+      "frames_assigned": 19,
+      "frames_processed": 19,
+      "compute_time_ms": 0.0098
+    }
+  ]
+}

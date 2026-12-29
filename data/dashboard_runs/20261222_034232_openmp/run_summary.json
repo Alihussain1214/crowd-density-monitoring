@@ -1,0 +1,26 @@
+{
+  "processing_mode": "OpenMP",
+  "video_source": "20261222_033920_256701_medium.mp4",
+  "num_frames": 31,
+  "total_people_detected": 297,
+  "compile_time_ms": 0.0,
+  "model_load_time_ms": 166.906,
+  "requested_threads": 8,
+  "max_threads_available": 1,
+  "actual_threads_used": 8,
+  "schedule": "static",
+  "openmp_compute_time_ms": 7.924468,
+  "openmp_bridge_wall_time_ms": 19.347,
+  "timings_ms": {
+    "video_open": 21.787,
+    "frame_extraction": 2625.112,
+    "yolo_detection_and_load": 5374.31,
+    "openmp_density_bridge": 19.347,
+    "density_json_save": 160.783,
+    "visualization_heatmap_save": 6176.087,
+    "sum_of_stages": 14377.426,
+    "unattributed_overhead": 17.045,
+    "full_pipeline_wall_clock": 14394.47
+  },
+  "output_root": "/mnt/e/crowd-density-monitoring/data/dashboard_runs/20261222_034232_openmp"
+}

@@ -1,0 +1,5 @@
+family,mode,mpi_processes,omp_threads,total_workers,frames,avg_time_ms,fps,speedup,efficiency_percent,unique_people_tracked,avg_people_per_frame,peak_crowd_count,total_person_detections
+Sequential,Sequential,1,1,1,41,23061.868,1.78,1.0,100.0,19,8.88,11,364
+OpenMP,OpenMP (4T),1,4,4,41,20219.028,2.03,1.141,28.52,19,8.88,11,364
+MPI,MPI (2P),2,1,2,41,20815.917,1.97,1.108,55.39,19,8.88,11,364
+Hybrid,Hybrid MPI + OpenMP (2P×4T),2,4,8,41,20682.899,1.98,1.115,13.94,19,8.88,11,364

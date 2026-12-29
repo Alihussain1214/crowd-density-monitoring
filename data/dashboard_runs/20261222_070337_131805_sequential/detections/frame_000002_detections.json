@@ -1,0 +1,107 @@
+{
+  "filename": "frame_000002.jpg",
+  "image_path": "/mnt/e/crowd-density-monitoring/data/dashboard_runs/20261222_070337_131805_sequential/frames/frame_000002.jpg",
+  "person_count": 7,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.9082,
+      "bbox": {
+        "x1": 443,
+        "y1": 3,
+        "x2": 616,
+        "y2": 502
+      },
+      "track_id": 1
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.8213,
+      "bbox": {
+        "x1": 179,
+        "y1": 0,
+        "x2": 377,
+        "y2": 582
+      },
+      "track_id": 2
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.8525,
+      "bbox": {
+        "x1": 891,
+        "y1": 145,
+        "x2": 968,
+        "y2": 380
+      },
+      "track_id": 3
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.8773,
+      "bbox": {
+        "x1": 1083,
+        "y1": 51,
+        "x2": 1256,
+        "y2": 481
+      },
+      "track_id": 4
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.7295,
+      "bbox": {
+        "x1": 352,
+        "y1": 55,
+        "x2": 449,
+        "y2": 440
+      },
+      "track_id": 5
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.7993,
+      "bbox": {
+        "x1": 972,
+        "y1": 107,
+        "x2": 1046,
+        "y2": 382
+      },
+      "track_id": 6
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.809,
+      "bbox": {
+        "x1": 1035,
+        "y1": 86,
+        "x2": 1118,
+        "y2": 466
+      },
+      "track_id": 7
+    }
+  ],
+  "track_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "tracking_enabled": true,
+  "tracking_method": "ByteTrack (Ultralytics)",
+  "tracking_error": "",
+  "annotated_image_path": "/mnt/e/crowd-density-monitoring/data/dashboard_runs/20261222_070337_131805_sequential/detections/frame_000002_detected.jpg",
+  "inference_time_ms": 102.09,
+  "device": "cpu",
+  "confidence_threshold": 0.45
+}

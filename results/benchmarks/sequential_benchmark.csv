@@ -1,0 +1,11 @@
+component,scope,frames_processed,total_time_ms,sum_of_frame_times_ms,overhead_ms,avg_time_per_frame_ms,min_time_per_frame_ms,max_time_per_frame_ms,fps,processing_mode
+1. Video Open,end-to-end-stage,1,129.394,129.394,0.0,129.394,129.394,129.394,,Sequential
+2. Frame Extraction (batch),end-to-end-stage,1,123.76,123.76,0.0,123.76,123.76,123.76,,Sequential
+3. YOLO Person Detection,end-to-end-stage,6,473.654,473.654,0.0,78.942,65.004,122.287,12.67,Sequential
+4. Frame Reload for Visualization,end-to-end-stage,6,2.381,2.381,0.0,0.397,0.315,0.523,2519.54,Sequential
+5. Crowd Density Estimation,end-to-end-stage,6,2.357,2.357,0.0,0.393,0.28,0.59,2545.28,Sequential
+6. Density Grid Drawing,end-to-end-stage,6,13.557,13.557,0.0,2.26,0.968,8.102,442.56,Sequential
+"7. Heatmap Overlay (Empty, 0 People)",end-to-end-stage,6,2.048,2.048,0.0,0.341,0.094,1.513,,Sequential
+8. Visualization & Heatmap Save,end-to-end-stage,6,6.095,6.095,0.0,1.016,0.83,1.337,984.49,Sequential
+Full Sequential Pipeline (Wall Clock),end-to-end-total,6,762.833,500.151,262.682,83.358,67.542,134.081,7.87,Sequential
+Heatmap (Separate Synthetic: 8 People),separate-synthetic-profile,6,30.761,30.761,0.0,5.127,4.81,5.544,195.05,Sequential
